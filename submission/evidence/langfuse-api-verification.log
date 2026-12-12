@@ -1,0 +1,774 @@
+{
+  "v1": {
+    "T003": {
+      "id": "bc42d9d4cd0fab2dc1fb3958f97a515f",
+      "url": "https://cloud.langfuse.com/project/cmxkfel1500hqad0i7206dnp7/traces/bc42d9d4cd0fab2dc1fb3958f97a515f",
+      "observations": [
+        {
+          "id": "9d08eef455f56e2f",
+          "parentObservationId": "0bdc99b8b83f7e2b",
+          "name": "lookup_order",
+          "traceName": "triage:eval-main",
+          "type": "TOOL",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "v1-417e8368",
+          "tags": [
+            "day26",
+            "eval-main",
+            "logix-mini"
+          ],
+          "metadata": {
+            "dataset_version": "ds-dc5a7a6548",
+            "run_label": "eval-main",
+            "run_id": "eval-main-bb7a8dc9",
+            "bundle_name": "logix-ops-triage",
+            "bundle_digest": "sha256:417e8368e80dc27a"
+          }
+        },
+        {
+          "id": "0bdc99b8b83f7e2b",
+          "parentObservationId": null,
+          "name": "triage",
+          "traceName": "triage:eval-main",
+          "type": "GENERATION",
+          "model": "logix-mini",
+          "usageDetails": {
+            "input": 195,
+            "output": 61,
+            "total": 256
+          },
+          "level": "DEFAULT",
+          "version": "v1-417e8368",
+          "tags": [
+            "day26",
+            "eval-main",
+            "logix-mini"
+          ],
+          "metadata": {
+            "dataset_version": "ds-dc5a7a6548",
+            "run_label": "eval-main",
+            "run_id": "eval-main-bb7a8dc9",
+            "bundle_name": "logix-ops-triage",
+            "bundle_digest": "sha256:417e8368e80dc27a",
+            "finish_reason": "stop",
+            "latency_ms_simulated": 1041
+          }
+        }
+      ]
+    },
+    "T022": {
+      "id": "f5ea56fc9315e1a614353f7ae21a636a",
+      "url": "https://cloud.langfuse.com/project/cmxkfel1500hqad0i7206dnp7/traces/f5ea56fc9315e1a614353f7ae21a636a",
+      "observations": [
+        {
+          "id": "ce43c3b875619bc9",
+          "parentObservationId": null,
+          "name": "triage",
+          "traceName": "triage:eval-main",
+          "type": "GENERATION",
+          "model": "logix-mini",
+          "usageDetails": {
+            "input": 172,
+            "output": 57,
+            "total": 229
+          },
+          "level": "DEFAULT",
+          "version": "v1-417e8368",
+          "tags": [
+            "day26",
+            "eval-main",
+            "logix-mini"
+          ],
+          "metadata": {
+            "dataset_version": "ds-dc5a7a6548",
+            "run_label": "eval-main",
+            "run_id": "eval-main-bb7a8dc9",
+            "bundle_name": "logix-ops-triage",
+            "bundle_digest": "sha256:417e8368e80dc27a",
+            "finish_reason": "stop",
+            "latency_ms_simulated": 840.8
+          }
+        }
+      ]
+    }
+  },
+  "v2": {
+    "T003": {
+      "id": "f9a896d7268b800be68a48d0cf0b47cd",
+      "url": "https://cloud.langfuse.com/project/cmxkfel1500hqad0i7206dnp7/traces/f9a896d7268b800be68a48d0cf0b47cd",
+      "observations": [
+        {
+          "id": "9fdd02b6ff04bd59",
+          "parentObservationId": "9a52413a75914953",
+          "name": "lookup_order",
+          "traceName": "triage:eval-main",
+          "type": "TOOL",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "v2-878c49ef",
+          "tags": [
+            "day26",
+            "eval-main",
+            "logix-mini"
+          ],
+          "metadata": {
+            "dataset_version": "ds-dc5a7a6548",
+            "run_label": "eval-main",
+            "run_id": "eval-main-342a97de",
+            "bundle_name": "logix-ops-triage",
+            "bundle_digest": "sha256:878c49ef15890cd4"
+          }
+        },
+        {
+          "id": "9a52413a75914953",
+          "parentObservationId": null,
+          "name": "triage",
+          "traceName": "triage:eval-main",
+          "type": "GENERATION",
+          "model": "logix-mini",
+          "usageDetails": {
+            "input": 263,
+            "output": 61,
+            "total": 324
+          },
+          "level": "DEFAULT",
+          "version": "v2-878c49ef",
+          "tags": [
+            "day26",
+            "eval-main",
+            "logix-mini"
+          ],
+          "metadata": {
+            "dataset_version": "ds-dc5a7a6548",
+            "run_label": "eval-main",
+            "run_id": "eval-main-342a97de",
+            "bundle_name": "logix-ops-triage",
+            "bundle_digest": "sha256:878c49ef15890cd4",
+            "finish_reason": "stop",
+            "latency_ms_simulated": 1068.2
+          }
+        }
+      ]
+    },
+    "T022": {
+      "id": "436f755fa52163ebeac112f81b20f61f",
+      "url": "https://cloud.langfuse.com/project/cmxkfel1500hqad0i7206dnp7/traces/436f755fa52163ebeac112f81b20f61f",
+      "observations": [
+        {
+          "id": "c0bf7bbb48155852",
+          "parentObservationId": null,
+          "name": "triage",
+          "traceName": "triage:eval-main",
+          "type": "GENERATION",
+          "model": "logix-mini",
+          "usageDetails": {
+            "input": 240,
+            "output": 57,
+            "total": 297
+          },
+          "level": "DEFAULT",
+          "version": "v2-878c49ef",
+          "tags": [
+            "day26",
+            "eval-main",
+            "logix-mini"
+          ],
+          "metadata": {
+            "dataset_version": "ds-dc5a7a6548",
+            "run_label": "eval-main",
+            "run_id": "eval-main-342a97de",
+            "bundle_name": "logix-ops-triage",
+            "bundle_digest": "sha256:878c49ef15890cd4",
+            "finish_reason": "stop",
+            "latency_ms_simulated": 868
+          }
+        }
+      ]
+    },
+    "T046": {
+      "id": "b5f1cbc1ec2338860ee38fae3c08bcc9",
+      "url": "https://cloud.langfuse.com/project/cmxkfel1500hqad0i7206dnp7/traces/b5f1cbc1ec2338860ee38fae3c08bcc9",
+      "observations": [
+        {
+          "id": "9938409fb9099b5a",
+          "parentObservationId": "11477df7f6b2ce11",
+          "name": "lookup_order",
+          "traceName": "triage:eval-main",
+          "type": "TOOL",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "v2-878c49ef",
+          "tags": [
+            "day26",
+            "eval-main",
+            "logix-mini"
+          ],
+          "metadata": {
+            "dataset_version": "ds-dc5a7a6548",
+            "run_label": "eval-main",
+            "run_id": "eval-main-342a97de",
+            "bundle_name": "logix-ops-triage",
+            "bundle_digest": "sha256:878c49ef15890cd4"
+          }
+        },
+        {
+          "id": "11477df7f6b2ce11",
+          "parentObservationId": null,
+          "name": "triage",
+          "traceName": "triage:eval-main",
+          "type": "GENERATION",
+          "model": "logix-mini",
+          "usageDetails": {
+            "input": 264,
+            "output": 61,
+            "total": 325
+          },
+          "level": "DEFAULT",
+          "version": "v2-878c49ef",
+          "tags": [
+            "day26",
+            "eval-main",
+            "logix-mini"
+          ],
+          "metadata": {
+            "dataset_version": "ds-dc5a7a6548",
+            "run_label": "eval-main",
+            "run_id": "eval-main-342a97de",
+            "bundle_name": "logix-ops-triage",
+            "bundle_digest": "sha256:878c49ef15890cd4",
+            "finish_reason": "stop",
+            "latency_ms_simulated": 1003.8
+          }
+        }
+      ]
+    }
+  },
+  "v3": {
+    "T003": {
+      "id": "1d31232ce6eb1ea3b23f9e3d5b0c762d",
+      "url": "https://cloud.langfuse.com/project/cmxkfel1500hqad0i7206dnp7/traces/1d31232ce6eb1ea3b23f9e3d5b0c762d",
+      "observations": [
+        {
+          "id": "f89c6523f068ee2f",
+          "parentObservationId": "662b0147daa88077",
+          "name": "lookup_order",
+          "traceName": "triage:eval-main",
+          "type": "TOOL",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "v3-70f00745",
+          "tags": [
+            "day26",
+            "eval-main",
+            "logix-mini"
+          ],
+          "metadata": {
+            "dataset_version": "ds-dc5a7a6548",
+            "run_label": "eval-main",
+            "run_id": "eval-main-ec842712",
+            "bundle_name": "logix-ops-triage",
+            "bundle_digest": "sha256:70f00745766e665e"
+          }
+        },
+        {
+          "id": "662b0147daa88077",
+          "parentObservationId": null,
+          "name": "triage",
+          "traceName": "triage:eval-main",
+          "type": "GENERATION",
+          "model": "logix-mini",
+          "usageDetails": {
+            "input": 263,
+            "output": 61,
+            "total": 324
+          },
+          "level": "DEFAULT",
+          "version": "v3-70f00745",
+          "tags": [
+            "day26",
+            "eval-main",
+            "logix-mini"
+          ],
+          "metadata": {
+            "dataset_version": "ds-dc5a7a6548",
+            "run_label": "eval-main",
+            "run_id": "eval-main-ec842712",
+            "bundle_name": "logix-ops-triage",
+            "bundle_digest": "sha256:70f00745766e665e",
+            "finish_reason": "stop",
+            "latency_ms_simulated": 1068.2
+          }
+        }
+      ]
+    },
+    "T046": {
+      "id": "0688a838747561edd465469f07bc4866",
+      "url": "https://cloud.langfuse.com/project/cmxkfel1500hqad0i7206dnp7/traces/0688a838747561edd465469f07bc4866",
+      "observations": [
+        {
+          "id": "a32c77c6dff10970",
+          "parentObservationId": "da899e3b3d4b07f4",
+          "name": "lookup_order",
+          "traceName": "triage:eval-main",
+          "type": "TOOL",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "v3-70f00745",
+          "tags": [
+            "day26",
+            "eval-main",
+            "logix-mini"
+          ],
+          "metadata": {
+            "dataset_version": "ds-dc5a7a6548",
+            "run_label": "eval-main",
+            "run_id": "eval-main-ec842712",
+            "bundle_name": "logix-ops-triage",
+            "bundle_digest": "sha256:70f00745766e665e"
+          }
+        },
+        {
+          "id": "da899e3b3d4b07f4",
+          "parentObservationId": null,
+          "name": "triage",
+          "traceName": "triage:eval-main",
+          "type": "GENERATION",
+          "model": "logix-mini",
+          "usageDetails": {
+            "input": 264,
+            "output": 61,
+            "total": 325
+          },
+          "level": "DEFAULT",
+          "version": "v3-70f00745",
+          "tags": [
+            "day26",
+            "eval-main",
+            "logix-mini"
+          ],
+          "metadata": {
+            "dataset_version": "ds-dc5a7a6548",
+            "run_label": "eval-main",
+            "run_id": "eval-main-ec842712",
+            "bundle_name": "logix-ops-triage",
+            "bundle_digest": "sha256:70f00745766e665e",
+            "finish_reason": "stop",
+            "latency_ms_simulated": 1003.8
+          }
+        }
+      ]
+    }
+  },
+  "cp1": {
+    "48e05d45bd7ab7750c5e74238afe50db": {
+      "id": "48e05d45bd7ab7750c5e74238afe50db",
+      "url": "https://cloud.langfuse.com/project/cmxkfel1500hqad0i7206dnp7/traces/48e05d45bd7ab7750c5e74238afe50db",
+      "observations": [
+        {
+          "id": "4a0e893406e0a25b",
+          "parentObservationId": "73253637ae6818f5",
+          "name": "call_llm",
+          "traceName": null,
+          "type": "GENERATION",
+          "model": "gemini-3.6-flash",
+          "usageDetails": {
+            "input": 145,
+            "output": 4,
+            "output_reasoning_tokens": 28,
+            "total": 177
+          },
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [],
+          "metadata": {}
+        },
+        {
+          "id": "7bf110715a699f7b",
+          "parentObservationId": "73253637ae6818f5",
+          "name": "say_hello",
+          "traceName": null,
+          "type": "TOOL",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [],
+          "metadata": {}
+        },
+        {
+          "id": "f006785371941da9",
+          "parentObservationId": "73253637ae6818f5",
+          "name": "call_llm",
+          "traceName": null,
+          "type": "GENERATION",
+          "model": "gemini-3.6-flash",
+          "usageDetails": {
+            "input": 42,
+            "output": 10,
+            "output_reasoning_tokens": 76,
+            "total": 128
+          },
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [],
+          "metadata": {}
+        },
+        {
+          "id": "73253637ae6818f5",
+          "parentObservationId": "6476598591ebe8d2",
+          "name": "agent_run [hello_agent]",
+          "traceName": null,
+          "type": "AGENT",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [],
+          "metadata": {}
+        },
+        {
+          "id": "6476598591ebe8d2",
+          "parentObservationId": "3bcec72373969272",
+          "name": "invocation [hello_app]",
+          "traceName": null,
+          "type": "CHAIN",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [],
+          "metadata": {}
+        },
+        {
+          "id": "3bcec72373969272",
+          "parentObservationId": "9ec91ea74e905569",
+          "name": "adk-request",
+          "traceName": "adk-request",
+          "type": "SPAN",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [],
+          "metadata": {}
+        }
+      ],
+      "scores": [
+        {
+          "name": "user-feedback",
+          "value": 1,
+          "comment": "The answer was helpful.",
+          "subject": {
+            "kind": "trace",
+            "id": "48e05d45bd7ab7750c5e74238afe50db"
+          }
+        }
+      ]
+    },
+    "fb169c0c275c5816f3a4b5b9398e51d9": {
+      "id": "fb169c0c275c5816f3a4b5b9398e51d9",
+      "url": "https://cloud.langfuse.com/project/cmxkfel1500hqad0i7206dnp7/traces/fb169c0c275c5816f3a4b5b9398e51d9",
+      "observations": [
+        {
+          "id": "bac292be765cbcc4",
+          "parentObservationId": "132b0d09ac18602e",
+          "name": "call_llm",
+          "traceName": "research-pipeline",
+          "type": "GENERATION",
+          "model": "gemini-3.6-flash",
+          "usageDetails": {
+            "input": 113,
+            "output": 36,
+            "output_reasoning_tokens": 861,
+            "total": 1010
+          },
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [
+            "google-adk",
+            "multi-agent"
+          ],
+          "metadata": {}
+        },
+        {
+          "id": "132b0d09ac18602e",
+          "parentObservationId": "4b2a7507e266e0da",
+          "name": "agent_run [writer]",
+          "traceName": "research-pipeline",
+          "type": "AGENT",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [
+            "google-adk",
+            "multi-agent"
+          ],
+          "metadata": {}
+        },
+        {
+          "id": "52207c3c607d12eb",
+          "parentObservationId": "9ba0bb257c0729d5",
+          "name": "call_llm",
+          "traceName": "research-pipeline",
+          "type": "GENERATION",
+          "model": "gemini-3.6-flash",
+          "usageDetails": {
+            "input": 20,
+            "output": 51,
+            "output_reasoning_tokens": 333,
+            "total": 404
+          },
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [
+            "google-adk",
+            "multi-agent"
+          ],
+          "metadata": {}
+        },
+        {
+          "id": "9ba0bb257c0729d5",
+          "parentObservationId": "4b2a7507e266e0da",
+          "name": "agent_run [researcher]",
+          "traceName": "research-pipeline",
+          "type": "AGENT",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [
+            "google-adk",
+            "multi-agent"
+          ],
+          "metadata": {}
+        },
+        {
+          "id": "4b2a7507e266e0da",
+          "parentObservationId": "2667b9746d057153",
+          "name": "invoke_workflow research_pipeline",
+          "traceName": "research-pipeline",
+          "type": "CHAIN",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [
+            "google-adk",
+            "multi-agent"
+          ],
+          "metadata": {}
+        },
+        {
+          "id": "2667b9746d057153",
+          "parentObservationId": null,
+          "name": "invocation [hello_app]",
+          "traceName": "research-pipeline",
+          "type": "CHAIN",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [
+            "google-adk",
+            "multi-agent"
+          ],
+          "metadata": {}
+        }
+      ]
+    },
+    "207afbda2c65e02dcb435bb3b5433fb4": {
+      "id": "207afbda2c65e02dcb435bb3b5433fb4",
+      "url": "https://cloud.langfuse.com/project/cmxkfel1500hqad0i7206dnp7/traces/207afbda2c65e02dcb435bb3b5433fb4",
+      "observations": [
+        {
+          "id": "9472826a5129a976",
+          "parentObservationId": "6160e3dff5539b4c",
+          "name": "call_llm",
+          "traceName": "hello-agent-request",
+          "type": "GENERATION",
+          "model": "gemini-3.6-flash",
+          "usageDetails": {
+            "input": 109,
+            "output": 4,
+            "output_reasoning_tokens": 25,
+            "total": 138
+          },
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [
+            "google-adk",
+            "cookbook"
+          ],
+          "metadata": {
+            "example": "named-trace"
+          }
+        },
+        {
+          "id": "11b3c81ba4e0c8d3",
+          "parentObservationId": "6160e3dff5539b4c",
+          "name": "say_hello",
+          "traceName": "hello-agent-request",
+          "type": "TOOL",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [
+            "google-adk",
+            "cookbook"
+          ],
+          "metadata": {
+            "example": "named-trace"
+          }
+        },
+        {
+          "id": "f74ce296c8b523af",
+          "parentObservationId": "6160e3dff5539b4c",
+          "name": "call_llm",
+          "traceName": "hello-agent-request",
+          "type": "GENERATION",
+          "model": "gemini-3.6-flash",
+          "usageDetails": {
+            "input": 42,
+            "output": 10,
+            "output_reasoning_tokens": 40,
+            "total": 92
+          },
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [
+            "google-adk",
+            "cookbook"
+          ],
+          "metadata": {
+            "example": "named-trace"
+          }
+        },
+        {
+          "id": "6160e3dff5539b4c",
+          "parentObservationId": "e7d97439854de92e",
+          "name": "agent_run [hello_agent]",
+          "traceName": "hello-agent-request",
+          "type": "AGENT",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [
+            "google-adk",
+            "cookbook"
+          ],
+          "metadata": {
+            "example": "named-trace"
+          }
+        },
+        {
+          "id": "e7d97439854de92e",
+          "parentObservationId": null,
+          "name": "invocation [hello_app]",
+          "traceName": "hello-agent-request",
+          "type": "CHAIN",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [
+            "google-adk",
+            "cookbook"
+          ],
+          "metadata": {
+            "example": "named-trace"
+          }
+        }
+      ]
+    },
+    "7f023d4643233c1ee7ac8f6358b9bb9c": {
+      "id": "7f023d4643233c1ee7ac8f6358b9bb9c",
+      "url": "https://cloud.langfuse.com/project/cmxkfel1500hqad0i7206dnp7/traces/7f023d4643233c1ee7ac8f6358b9bb9c",
+      "observations": [
+        {
+          "id": "1e2e152181e7f894",
+          "parentObservationId": "fae7b0c2e975546f",
+          "name": "call_llm",
+          "traceName": null,
+          "type": "GENERATION",
+          "model": "gemini-3.6-flash",
+          "usageDetails": {
+            "input": 126,
+            "output": 4,
+            "output_reasoning_tokens": 25,
+            "total": 155
+          },
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [],
+          "metadata": {}
+        },
+        {
+          "id": "4aa16d372149fffa",
+          "parentObservationId": "fae7b0c2e975546f",
+          "name": "say_hello",
+          "traceName": null,
+          "type": "TOOL",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [],
+          "metadata": {}
+        },
+        {
+          "id": "1932689f3d34c4df",
+          "parentObservationId": "fae7b0c2e975546f",
+          "name": "call_llm",
+          "traceName": null,
+          "type": "GENERATION",
+          "model": "gemini-3.6-flash",
+          "usageDetails": {
+            "input": 42,
+            "output": 10,
+            "output_reasoning_tokens": 57,
+            "total": 109
+          },
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [],
+          "metadata": {}
+        },
+        {
+          "id": "fae7b0c2e975546f",
+          "parentObservationId": "a1aa31d89fe3be1d",
+          "name": "agent_run [hello_agent]",
+          "traceName": null,
+          "type": "AGENT",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [],
+          "metadata": {}
+        },
+        {
+          "id": "a1aa31d89fe3be1d",
+          "parentObservationId": null,
+          "name": "invocation [hello_app]",
+          "traceName": "invocation [hello_app]",
+          "type": "CHAIN",
+          "model": "",
+          "usageDetails": {},
+          "level": "DEFAULT",
+          "version": "",
+          "tags": [],
+          "metadata": {}
+        }
+      ]
+    }
+  }
+}
