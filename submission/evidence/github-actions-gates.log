@@ -1,0 +1,15 @@
+https://github.com/hnib1908/K5-Track2-DAY26-VuVanBinh-2A202603831-LLMOps-AgentOps-Release-Observability/actions/runs/48980161324/job/150650882272
+2026-12-12T13:31:52.0593554Z 11 passed in 0.03s
+2026-12-12T13:31:52.1457918Z baseline  v1 sha256:417e8368e80dc27a
+2026-12-12T13:31:52.1459621Z candidate v2.yaml sha256:878c49ef15890cd4
+2026-12-12T13:31:52.1460900Z GATE (gate-v1): PASS
+2026-12-12T13:31:52.1461789Z   [OK ] score_drop              -0.1833 <= 0.02
+
+https://github.com/hnib1908/K5-Track2-DAY26-VuVanBinh-2A202603831-LLMOps-AgentOps-Release-Observability/actions/runs/48980155174/job/150650863134
+2026-12-12T13:31:37.6854643Z 11 passed in 0.05s
+2026-12-12T13:31:37.7950779Z baseline  v2 sha256:878c49ef15890cd4
+2026-12-12T13:31:37.7953674Z candidate v3-hotfix.yaml sha256:70f00745766e665e
+2026-12-12T13:31:37.7955732Z GATE (gate-v1): FAIL
+2026-12-12T13:31:37.7957272Z   [X  ] score_drop               0.1167 <= 0.02
+2026-12-12T13:31:37.7958748Z   - score_drop: 0.116667 không đạt yêu cầu <= 0.02
+2026-12-12T13:31:37.8063677Z ##[error]Process completed with exit code 1.
